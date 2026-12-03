@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.turkmen4284-eng/rostu-mcp",
+  "title": "ROSTU",
+  "description": "Company formation, bank account and cross-border payment paperwork for foreign firms in Türkiye.",
+  "repository": {
+    "url": "https://github.com/turkmen4284-eng/rostu-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rostu.com.tr/mcp"
+    }
+  ]
+}
